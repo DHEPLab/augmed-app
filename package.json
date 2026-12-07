@@ -90,5 +90,8 @@
     "transformIgnorePatterns": [
       "node_modules/(?!axios)"
     ]
+  },
+  "overrides": {
+    "websocket-driver": "0.8.3"
   }
 }
